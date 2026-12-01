@@ -126,6 +126,8 @@ I also contribute to **[TandemVector Labs](https://github.com/TandemVector-Labs)
 
 **Joint GitHub stewardship:** [GOD13emad](https://github.com/GOD13emad) and [MMZ](https://github.com/mohammadmohammadzadeh19960-code) share management of the organization. This does not change authorship, ownership, or the official release location of any personal upstream.
 
+**[Local CI and technical review policy](https://github.com/TandemVector-Labs/.github/blob/main/LOCAL_CI_POLICY.md)** — exact-source, owner-host verification and the distinction between technical QA and independent human approval.
+
 ## Independent developer projects
 
 These projects serve different purposes and have distinct release maturity.
